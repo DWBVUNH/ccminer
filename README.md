@@ -30,9 +30,9 @@ yes | pkg install libjansson wget nano
 ## [ Clone Repo]
 ```
 mkdir ccminer && cd ccminer
-wget https://raw.githubusercontent.com/DWBVUNH/ccminer/3.8.3-4/ccminer
-wget https://raw.githubusercontent.com/DWBVUNH/ccminer/3.8.3-4/config.json
-wget https://raw.githubusercontent.com/DWBVUNH/ccminer/3.8.3-4/start.sh
+wget https://raw.githubusercontent.com/DWBVUNH/ccminer/ccminer
+wget https://raw.githubusercontent.com/DWBVUNH/ccminer/config.json
+wget https://raw.githubusercontent.com/DWBVUNH/ccminer/start.sh
 chmod +x ccminer start.sh
 ```
 
